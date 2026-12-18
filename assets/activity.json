@@ -1,5 +1,5 @@
 {
- "commits_30d": 212,
+ "commits_30d": 209,
  "repos": 10,
  "rows": [
   {
@@ -13,9 +13,9 @@
     1,
     0,
     0,
-    0,
-    81,
-    9,
+    39,
+    47,
+    4,
     0,
     0,
     0
@@ -32,8 +32,8 @@
     0,
     0,
     0,
-    2,
-    4,
+    5,
+    1,
     0,
     0,
     0,
@@ -45,13 +45,13 @@
    "line": "Tests investment ideas against reality before any money does.",
    "last": "12 Nov",
    "weeks": [
-    8,
+    7,
     0,
     0,
     0,
     7,
-    35,
-    62,
+    36,
+    61,
     0,
     0,
     0,
