@@ -1,5 +1,5 @@
 {
- "commits_30d": 249,
+ "commits_30d": 245,
  "repos": 10,
  "rows": [
   {
@@ -7,14 +7,14 @@
    "line": "Turns any PDF into an audiobook in natural Spanish.",
    "last": "22 Nov",
    "weeks": [
-    9,
+    0,
     0,
     1,
     0,
     0,
     0,
-    61,
-    29,
+    79,
+    11,
     0,
     0,
     0,
@@ -45,13 +45,13 @@
    "line": "Tests investment ideas against reality before any money does.",
    "last": "12 Nov",
    "weeks": [
-    2,
     0,
     0,
     0,
-    7,
-    36,
-    61,
+    0,
+    35,
+    10,
+    59,
     0,
     0,
     0,
